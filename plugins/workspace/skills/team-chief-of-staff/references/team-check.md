@@ -1,0 +1,7 @@
+# The TEAM CHECK request
+
+Read when the owner says yes to the TEAM CHECK. It runs Daily, 75 minutes after the team's `morningTime` (past the hour the record allows before it counts the morning as missed), on Sonnet where the owner's Claude offers a model choice, with the read tools allowed and nothing else. Write the request for the owner to approve, in their language:
+
+“TEAM CHECK. Read my whole team record once (team_read without a person), and for each person who is switched on look at today's run. If any of them shows ran or held, a result is in: end quietly, with no notification and nothing more than ‘Team reported.’ in this chat. Otherwise, if the record could not be read, or any switched-on person's today shows could not tell, ask for one phone notification with exactly ‘TEAM CHECK: the team record could not be read today.’, because not knowing is not the same as nobody reporting. Otherwise, if any switched-on person's today shows missed, ask for one phone notification with exactly ‘TEAM CHECK: the morning team did not report today.’ Otherwise nobody was due today: end quietly. Read only: file, draft, send and change nothing.”
+
+The owner makes it, in this project's scheduled tasks or by saying yes here, where Claude sets it up; this skill writes the request and offers it, and never sets it up unasked. No skill can see the owner's scheduled tasks, so whether it exists is never claimed.
