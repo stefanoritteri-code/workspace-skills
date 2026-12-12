@@ -1,10 +1,10 @@
 # Filing the work
 
-The project instruction governs consent, and its FILING says whether this room asks once or files what the conversation makes clear; wherever a skill says to ask before filing, it follows that. An explicit request to keep an act is already its yes; do not ask twice. A yes to our recommendation does not supply the owner's wording for a decision: ask for their words. A page is knowledge, a decision is an adopted choice or rule, and a task is an adopted next action. A complete filing can contain page → decision with its `page` → task with a deadline. These are distinct acts: do not invent a decision or follow-up to fill the shape. File authorized parts and state any missing choice or date. A note can remain only a page; Day also has native day and journal records.
+The project instruction governs consent, and its FILING says whether this room asks once or files what the conversation makes clear; wherever a skill says to ask before filing, it follows that. A page is knowledge, a decision is an adopted choice or rule, and a task is an adopted next action. A complete filing can contain page → decision with its `page` → task with a deadline. These are distinct acts: do not invent a decision or follow-up to fill the shape. File authorized parts and state any missing choice or date. A note can remain only a page; Day also has native day and journal records.
 
 ## Before writing
 
-Read `standing` and live `search_records` for the topic and relevant adopted scope, including alternative wording. Retrieve the current decision's real ID before replacing it. A failed decision read blocks a supposedly new rule that depends on it. Fixed rules cannot be changed or promoted here. Find the relevant page through `recall` and `read_source`; do not change imported originals. Check `list_tasks` (except in a council sitting, which reads no task list and uses `search_work` alone), complete its pagination without intervening writes, and use `search_work` for the actual project before creating a duplicate follow-up.
+Retrieve the current decision's real ID before replacing it. A failed decision read blocks a supposedly new rule that depends on it. Fixed rules cannot be changed or promoted here. Find the relevant page through `recall` and `read_source`; do not change imported originals. Check `list_tasks` (except in a council sitting, which reads no task list and uses `search_work` alone), complete its pagination without intervening writes, and use `search_work` for the actual project before creating a duplicate follow-up.
 
 ## Page and attribution
 
@@ -30,11 +30,9 @@ Create a project only when adopted and the skill permits it: `make_project` take
 
 ## Receipts and recovery
 
-Every new act has a new `request_id` of at least eight letters, digits or hyphens. The first accepted act wins under an ID even if later words differ. Never recycle it for changed content. Read each receipt before dependent acts. Saved, repeated, refused, held and uncertain are different states; a partly completed chain remains partial.
+Conversational consent and application approval are distinct. For a held act give the approval page returned in the receipt; the owner approves there. The skill cannot approve for them. Do not duplicate, change route or perform dependent writes until confirmation.
 
-Conversational consent and application approval are distinct. For a held act give the approval page returned in the receipt; the owner approves there. The skill cannot approve for them. Do not duplicate, change route or perform dependent writes until confirmation. Use available reads, including `list_pending` only if exposed, to verify the outcome.
-
-For an uncertain decision, search the record before any identical same-ID retry specifically allowed by the project instruction. For uncertain pages, tasks, drafts or other acts, stop writes: do not retry with the same ID, a new ID or another connector. Read what is reachable and identify the project's operator as the recovery route. A clean refusal may be corrected for its demonstrated cause; a transport failure is not a clean refusal.
+For uncertain pages, tasks, drafts or other acts, stop writes: do not retry with the same ID, a new ID or another connector. Read what is reachable and identify the project's operator as the recovery route. A clean refusal may be corrected for its demonstrated cause; a transport failure is not a clean refusal.
 
 Distinguish three page results: file saved but index not updated (readable at its path, search incomplete); file saved but index rejected possible credentials (operator intervention, no copy to bypass it); file saved but request receipt not recorded (read back, never resend). Do not reproduce secrets in error reports or searches.
 
